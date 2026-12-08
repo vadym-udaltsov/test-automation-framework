@@ -1,0 +1,1 @@
+[{"uid":"88b999449aed2ebc","name":"openSauceDemo","time":{"start":1796738292665,"stop":1796738300102,"duration":7437},"status":"passed","severity":"normal"},{"uid":"e3fbe92a1953dfe3","name":"verifySauceDemo","time":{"start":1796738300213,"stop":1796738300312,"duration":99},"status":"passed","severity":"normal"}]
